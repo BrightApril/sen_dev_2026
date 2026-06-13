@@ -253,9 +253,68 @@ main {
     margin-top: 1rem;
 }
 
+.deployment-guide {
+    text-align: center;
+}
+
+.deployment-guide h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-desc {
+    color: var(--text-secondary);
+    margin-bottom: 3rem;
+    font-size: 1.125rem;
+}
+
+.deployment-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.deploy-step {
+    display: flex;
+    gap: 1.5rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+    padding: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.step-icon {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+}
+
+.step-content h3 {
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.step-content p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.code-block {
+    background: #1e293b;
+    padding: 1.25rem;
+    border-radius: 8px;
+    font-family: monospace;
+    color: #a78bfa;
+    line-height: 1.5;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 @media (max-width: 768px) {
     .hero h1 { font-size: 3rem; }
     .hero h1 span { font-size: 1.5rem; }
-    .step { flex-direction: column; text-align: center; }
+    .step, .deploy-step { flex-direction: column; text-align: center; }
     .term-grid { grid-template-columns: 1fr; }
 }
