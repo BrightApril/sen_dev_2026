@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>바이브 코딩 (Vibe Coding) | 코딩의 새로운 시대</title>
+    <meta name="description" content="AI와 함께 자연어로 개발하는 바이브 코딩(Vibe Coding)을 소개합니다.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <main>
+        <section class="hero glass-panel">
+            <span class="badge">뉴 노멀</span>
+            <h1>바이브 코딩 <span>Vibe Coding</span></h1>
+            <p>코드를 한 줄도 몰라도 괜찮습니다. 느낌적인 느낌(Vibe)만으로 아이디어를 현실로 만드세요.</p>
+            <button class="cta-button" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">자세히 알아보기</button>
+        </section>
+
+        <section id="about" class="features">
+            <div class="feature-card glass-panel" style="transition-delay: 0.1s;">
+                <div class="icon">🗣️</div>
+                <h3>자연어 기반</h3>
+                <p>사람의 언어로 지시하면 AI가 이해하고 코드를 작성합니다.</p>
+            </div>
+            <div class="feature-card glass-panel" style="transition-delay: 0.2s;">
+                <div class="icon">🚀</div>
+                <h3>초고속 개발</h3>
+                <p>기획부터 배포까지, 전에 없던 속도로 프로덕트를 완성합니다.</p>
+            </div>
+            <div class="feature-card glass-panel" style="transition-delay: 0.3s;">
+                <div class="icon">✨</div>
+                <h3>창의성 집중</h3>
+                <p>문법과 에러에 얽매이지 않고 비즈니스 로직과 디자인에 집중하세요.</p>
+            </div>
+        </section>
+        
+        <section class="how-it-works glass-panel" style="transition-delay: 0.4s;">
+            <h2>어떻게 작동하나요?</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <p>만들고 싶은 것을 프롬프트로 설명합니다.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <p>AI가 즉석에서 코드를 생성하고 실행합니다.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <p>피드백을 주고받으며 결과물을 다듬습니다.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Add simple reveal animation on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        // Add small delay to hero section
+        setTimeout(() => {
+            document.querySelector('.hero').classList.add('visible');
+        }, 100);
+
+        document.querySelectorAll('.glass-panel:not(.hero)').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
